@@ -22,7 +22,7 @@ A Flutter-based parking rental and booking application.
 Clone this repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Nirjhor63/ParkSafe.git
 ```
 
 Install dependencies:
