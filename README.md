@@ -36,3 +36,10 @@ Run the application:
 ```bash
 flutter run
 ```
+## Download
+
+Download the latest ParkSafe APK:
+
+[Download ParkSafe APK](YOUR_RELEASE_URL)
+
+Install the APK on your Android device to try the application.
