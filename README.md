@@ -40,6 +40,6 @@ flutter run
 
 Download the latest ParkSafe APK:
 
-[Download ParkSafe APK](YOUR_RELEASE_URL)
+[Download ParkSafe APK](https://github.com/Nirjhor63/ParkSafe/releases/tag/v1.0)
 
 Install the APK on your Android device to try the application.
