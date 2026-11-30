@@ -1,0 +1,45 @@
+name: parksafe
+description: ParkSafe with booking feature
+version: 1.0.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.1.0
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.1
+  firebase_core: ^4.4.0
+  firebase_auth: ^6.1.4
+  get: ^4.7.3
+  cupertino_icons: ^1.0.8
+  get_storage: ^2.1.1
+  lottie: ^3.3.2
+  connectivity_plus: ^7.0.0
+  cloud_firestore: ^6.1.2
+  google_sign_in: ^7.2.0
+  geolocator: ^10.1.0
+
+dev_dependencies:
+  flutter_native_splash: ^2.3.6
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/parksafelogo2.png"
+  adaptive_icon_background: "assets/images/white.png"
+  adaptive_icon_foreground: "assets/images/parksafelogo2.png"
+
+flutter_native_splash:
+  color: "#36F4B5"
+  android: true
+  ios: true
+  web: false
